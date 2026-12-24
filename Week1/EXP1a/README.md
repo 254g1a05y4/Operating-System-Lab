@@ -199,7 +199,7 @@ cd ..
 ```
 
 # Output:
-![Parent Directory](images/cd..png)
+![Parent Directory](images/cd...png)
 
 ```bash
 # 26. Remove empty directory
