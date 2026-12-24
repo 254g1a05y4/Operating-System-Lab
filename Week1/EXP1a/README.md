@@ -123,7 +123,7 @@ echo $HOME
 ```
 
 # Output:
-![Home](images/Home.png)
+![Home](images/HOME.png)
 
 ```bash
 # 16. Basic calculator
@@ -174,7 +174,7 @@ mkdir dir
 ```
 
 # Output:
-![Mkdir](images/mkdirdir.png)
+![Mkdir](images/madirdir.png)
 
 ```bash
 # 22. Create multiple directories
@@ -182,7 +182,7 @@ mkdir dir1 dir2
 ```
 
 # Output:
-![Multiple Directories](images/mkdirdir1dir2.png)
+![Multiple Directories](images/madirdir1dir2.png)
 
 ```bash
 # 23. Switch to home directory
