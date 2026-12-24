@@ -60,7 +60,7 @@ cal 2026
 ```
 
 # Output:
-![Year Cal](images/cal 2026.png)
+![Year Cal](images/cal2026.png)
 
 ```bash
 # 8. Display all logged-in users
@@ -139,7 +139,7 @@ man ls
 ```
 
 # Output:
-![Manual](images/man ls.png)
+![Manual](images/manls.png)
 
 ```bash
 # 18. Display command history
@@ -174,7 +174,7 @@ mkdir dir
 ```
 
 # Output:
-![Mkdir](images/mkdir dir.png)
+![Mkdir](images/mkdirdir.png)
 
 ```bash
 # 22. Create multiple directories
@@ -182,7 +182,7 @@ mkdir dir1 dir2
 ```
 
 # Output:
-![Multiple Directories](images/mkdir dir1 dir2.png)
+![Multiple Directories](images/mkdirdir1dir2.png)
 
 ```bash
 # 23. Switch to home directory
@@ -199,7 +199,7 @@ cd ..
 ```
 
 # Output:
-![Parent Directory](images/cd ..png)
+![Parent Directory](images/cd..png)
 
 ```bash
 # 26. Remove empty directory
@@ -217,7 +217,7 @@ cat > file1
 ```
 
 # Output:
-![Create File](images/cat file1.png)
+![Create File](images/catfile1.png)
 
 ```bash
 # 28. Display file contents
@@ -225,7 +225,7 @@ cat file1
 ```
 
 # Output:
-![Display File](images/file1 cat.png)
+![Display File](images/file1cat.png)
 
 ```bash
 # 29. Append contents to a file
