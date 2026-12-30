@@ -165,3 +165,7 @@ cat testfile.txt
 ## RESULT
 
 Thus, the program using UNIX system calls such as `fork()`, `exec()`, `getpid()`, `wait()`, `stat()`, `opendir()`, `readdir()`, `open()`, `write()`, `close()` and `exit()` was executed successfully.
+
+## Status
+
+Experiment 2 completed successfully.
